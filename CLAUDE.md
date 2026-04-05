@@ -87,4 +87,6 @@ Schema file: `prisma/schema.prisma`. Always check this file when referencing the
 
 ## Code style
 
-Use comments sparingly. Only comment complex or non-obvious logic.
+Use comments sparingly. Only comment complex or non-obvious logic, especially when code involves database interactions or data transformations.
+
+Max line width is 120 characters.

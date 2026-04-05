@@ -1,0 +1,72 @@
+[    7825ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_2ce9398a._.js:16383
+[    8727ms] [LOG] [Fast Refresh] done in NaNms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   42892ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   43816ms] [LOG] [Fast Refresh] done in 1024ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   45296ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   45647ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   51214ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   51224ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   55322ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   55331ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   59045ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   59055ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   59119ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'logo')
+    at BrandCard (blob:http://localhost:3000/21b10abe-116f-4bd7-8007-acb6f737e0a7:14:25)
+    at ze (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:47846)
+    at _c (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:70466)
+    at av (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:80779)
+    at qv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:116269)
+    at $h (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115351)
+    at Jf (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115189)
+    at Dv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:112026)
+    at Rv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:123678)
+    at I (https://esm.sh/scheduler@0.27.0/es2022/scheduler.mjs:3:2059) @ https://esm.sh/react-dom@19.2.4/es2022/client.mjs:9
+[   59129ms] [ERROR] Error caught by boundary: TypeError: Cannot read properties of undefined (reading 'logo')
+    at BrandCard (blob:http://localhost:3000/21b10abe-116f-4bd7-8007-acb6f737e0a7:14:25)
+    at ze (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:47846)
+    at _c (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:70466)
+    at av (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:80779)
+    at qv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:116269)
+    at $h (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115351)
+    at Jf (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115189)
+    at Dv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:112026)
+    at Rv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:123678)
+    at I (https://esm.sh/scheduler@0.27.0/es2022/scheduler.mjs:3:2059) {componentStack: 
+    at BrandCard (blob:http://localhost:3000/21b1…a7:3:3)
+    at ErrorBoundary (about:srcdoc:116:9)} @ about:srcdoc:124
+[   62238ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   62248ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   64714ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   64722ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   66492ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   66500ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   92437ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   92447ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   92509ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'logo')
+    at BrandCard (blob:http://localhost:3000/3876d7d9-7bfe-43ff-8994-3ae82ecde587:14:25)
+    at ze (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:47846)
+    at _c (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:70466)
+    at av (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:80779)
+    at qv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:116269)
+    at $h (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115351)
+    at Jf (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115189)
+    at Dv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:112026)
+    at Rv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:123678)
+    at I (https://esm.sh/scheduler@0.27.0/es2022/scheduler.mjs:3:2059) @ https://esm.sh/react-dom@19.2.4/es2022/client.mjs:9
+[   92509ms] [ERROR] Error caught by boundary: TypeError: Cannot read properties of undefined (reading 'logo')
+    at BrandCard (blob:http://localhost:3000/3876d7d9-7bfe-43ff-8994-3ae82ecde587:14:25)
+    at ze (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:47846)
+    at _c (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:70466)
+    at av (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:80779)
+    at qv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:116269)
+    at $h (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115351)
+    at Jf (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:115189)
+    at Dv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:112026)
+    at Rv (https://esm.sh/react-dom@19.2.4/es2022/client.mjs:10:123678)
+    at I (https://esm.sh/scheduler@0.27.0/es2022/scheduler.mjs:3:2059) {componentStack: 
+    at BrandCard (blob:http://localhost:3000/3876…87:3:3)
+    at ErrorBoundary (about:srcdoc:116:9)} @ about:srcdoc:124
+[  178152ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  178214ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[  254887ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  254989ms] [LOG] [Fast Refresh] done in 203ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
